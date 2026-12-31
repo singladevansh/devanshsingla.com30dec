@@ -1,0 +1,8 @@
+---
+import Site from '../layouts/Site.astro';
+import {nav} from '../data/site.mjs';
+export function getStaticPaths(){return nav.filter(([page])=>page!=='home').map(([page,title])=>({params:{page},props:{title}}));}
+const {page}=Astro.params;
+const {title}=Astro.props;
+---
+<Site page={page} title={title}/>

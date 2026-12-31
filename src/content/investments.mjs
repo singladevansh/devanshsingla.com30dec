@@ -1,0 +1,3 @@
+export default function renderPage({page, a, ext, title, head, row, project, newsletter, emptyPortfolio, links, nav, posts, research, date, icon, portfolioMetrics, portfolioChart, holdingsTable, portfolioMethodology}) {
+return title('Investment journal','Public investment portfolio','A space for reporting investment performance, allocation and the reasoning behind portfolio decisions.')+emptyPortfolio()+`<div class="detail-grid section-gap"><section>${head('Holdings & allocation')}${holdingsTable()}</section><aside class="sidebar-note"><h3>Methodology & disclosures</h3><p>${portfolioMethodology()}</p><p>Historical performance is not a guarantee of future returns. No investment advice is provided here.</p></aside></div>`;
+}
